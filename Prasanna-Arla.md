@@ -7,6 +7,7 @@
 <br>4. Implemented the PageRank  code in my own folder using apache beam.</br>
 <br>5. Implemented the Job1 and Job2 mapper for the project and worked on it up to date. </br>
 <br>6. Discussed the overview of the project with all my team members and tried to solve the errors.</br>
+<br>7. I have attending to the group meetings with my team members after the class hours also and have been trying to understand the subject in deep.
 
 
 
