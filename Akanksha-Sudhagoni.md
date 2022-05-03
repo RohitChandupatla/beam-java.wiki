@@ -8,6 +8,6 @@
 
 **Monday, April 18, 2022:**  Worked on the directory and minimalpagerank code.
 
-** Sunday, April 24, 2022:** Worked on job2.
+**Sunday, April 24, 2022:** Worked on job2.
 
-** Tuesday, April 26, 2022:** Completed job1 and job 2.
+**Tuesday, April 26, 2022:** Completed job1 and job 2.
